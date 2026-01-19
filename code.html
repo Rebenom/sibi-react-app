@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sistem Informasi Budaya Indonesia - Warisan Nusantara</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#141414",
+                        "terracotta": "#E07A5F",
+                        "terracotta-dark": "#C55B42",
+                        "gold": "#F2CC8F",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#191919",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    backgroundImage: {
+                        'batik-pattern': "url('data:image/svg+xml,%3Csvg width=\\'60\\' height=\\'60\\' viewBox=\\'0 0 60 60\\' xmlns=\\'http://www.w3.org/2000/svg\\'%3E%3Cg fill=\\'none\\' fill-rule=\\'evenodd\\'%3E%3Cg fill=\\'%239C92AC\\' fill-opacity=\\'0.05\\'%3E%3Cpath d=\\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')",
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom styles for subtle animations/effects not handled by Tailwind classes */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .hero-scrim {
+            background: linear-gradient(to bottom, rgba(20, 20, 20, 0.3) 0%, rgba(20, 20, 20, 0.6) 50%, rgba(20, 20, 20, 0.9) 100%);
+        }
+
+        .btn-glow {
+            box-shadow: 0 0 20px rgba(224, 122, 95, 0.4);
+            transition: all 0.3s ease;
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 30px rgba(224, 122, 95, 0.6);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="font-display antialiased text-primary bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Navigation -->
+<nav class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
+<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 text-white">
+<!-- Gunungan Wayang abstract icon using Material Symbol -->
+<span class="material-symbols-outlined text-3xl text-gold">temple_hindu</span>
+</div>
+<h1 class="text-white text-xl font-bold tracking-tight">SIBI</h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-white/80 hover:text-gold text-sm font-medium transition-colors" href="#">Beranda</a>
+<a class="text-white/80 hover:text-gold text-sm font-medium transition-colors" href="#">Peta Budaya</a>
+<a class="text-white/80 hover:text-gold text-sm font-medium transition-colors" href="#">Tentang Kami</a>
+</div>
+<div class="flex items-center gap-3">
+<button class="hidden md:flex items-center justify-center px-4 py-2 text-sm font-bold text-white transition-colors hover:text-gold">
+                    Masuk
+                </button>
+<button class="flex items-center justify-center px-5 py-2 rounded-full border border-white/20 bg-white/10 text-white text-sm font-bold backdrop-blur-sm hover:bg-white/20 transition-all">
+                    Daftar
+                </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen w-full flex flex-col items-center justify-center overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Cinematic panoramic view of Borobudur temple at sunrise with mist" class="w-full h-full object-cover object-center" data-alt="Cinematic panoramic view of Borobudur temple at sunrise with mist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGe8m2rlMGdKkOvji9tHQrm4j7DpTqmUxFswMVZSur6bbpXD6mB0Z7vPjbIYvA2YsdimgMEcEcI2Nv8ksFCnPy8G6YE4G9sg5uKUPjs2Deg-xmYDs0m8jXyETS91AewQs3U5hePt5o4hARa_ZOeCtjNyEKZORcyjYa959_U2KkoVGY4RgXSGOPHdyQFlvv9TrQiSSDg3q3CheKIMWvV_HwZpzKei2XhRs-kM_W3eALXKl1qMS3wSw07nozBhJDLw16ZKAKz83vzqk"/>
+</div>
+<!-- Scrim/Overlay -->
+<div class="absolute inset-0 z-10 hero-scrim"></div>
+<!-- Content -->
+<div class="relative z-20 container mx-auto px-6 flex flex-col items-center text-center mt-20">
+<div class="mb-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+<span class="text-xs font-medium text-white tracking-wider uppercase">Portal Resmi Budaya Indonesia</span>
+</div>
+<h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-white/70 tracking-tighter mb-6 drop-shadow-lg leading-[1.1]">
+                WARISAN BUDAYA<br/>NUSANTARA
+            </h1>
+<p class="text-lg md:text-xl text-white/90 font-light max-w-2xl mb-10 leading-relaxed drop-shadow-md">
+                Jelajahi kekayaan 38 provinsi dari Sabang sampai Merauke. Sebuah arsip digital untuk melestarikan identitas bangsa.
+            </p>
+<button class="group relative inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white transition-all duration-200 bg-gradient-to-r from-terracotta to-terracotta-dark rounded-full btn-glow focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-terracotta">
+<span class="mr-2">Mulai Eksplorasi</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span>
+</button>
+</div>
+<!-- Floating Stats at Bottom -->
+<div class="relative z-20 w-full max-w-5xl mx-auto mt-auto mb-12 px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 bg-black/40 backdrop-blur-md rounded-2xl p-6 border border-white/10">
+<div class="flex items-center gap-4 justify-center md:justify-start border-b md:border-b-0 md:border-r border-white/10 pb-4 md:pb-0 md:pr-4">
+<div class="p-3 bg-white/10 rounded-xl text-gold">
+<span class="material-symbols-outlined text-2xl">map</span>
+</div>
+<div class="text-left">
+<p class="text-3xl font-bold text-white">38</p>
+<p class="text-sm text-white/70 font-medium">Provinsi Terdaftar</p>
+</div>
+</div>
+<div class="flex items-center gap-4 justify-center md:justify-start border-b md:border-b-0 md:border-r border-white/10 pb-4 md:pb-0 md:pr-4">
+<div class="p-3 bg-white/10 rounded-xl text-gold">
+<span class="material-symbols-outlined text-2xl">home_work</span>
+</div>
+<div class="text-left">
+<p class="text-3xl font-bold text-white">100+</p>
+<p class="text-sm text-white/70 font-medium">Rumah Adat</p>
+</div>
+</div>
+<div class="flex items-center gap-4 justify-center md:justify-start">
+<div class="p-3 bg-white/10 rounded-xl text-gold">
+<span class="material-symbols-outlined text-2xl">checkroom</span>
+</div>
+<div class="text-left">
+<p class="text-3xl font-bold text-white">150+</p>
+<p class="text-sm text-white/70 font-medium">Pakaian Tradisional</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 animate-bounce text-white/50">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</section>
+<!-- Feature Highlights Section with Batik Overlay -->
+<section class="relative py-24 bg-background-light dark:bg-background-dark overflow-hidden">
+<!-- Subtle Batik Background Pattern -->
+<div class="absolute inset-0 opacity-10 bg-batik-pattern pointer-events-none"></div>
+<div class="container mx-auto px-6 relative z-10">
+<div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="text-terracotta font-bold text-sm tracking-widest uppercase mb-2">Fitur Utama</h2>
+<h3 class="text-3xl md:text-4xl font-black text-primary leading-tight">
+                        Menghubungkan Masa Lalu <br/>dengan Masa Depan
+                    </h3>
+</div>
+<div class="max-w-md">
+<p class="text-gray-600 dark:text-gray-400">
+                        Platform komprehensif yang dirancang untuk edukasi, pelestarian, dan promosi budaya Indonesia ke panggung dunia.
+                    </p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group bg-white dark:bg-[#222] p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 hover:border-terracotta/50 transition-colors shadow-sm hover:shadow-lg">
+<div class="w-14 h-14 bg-terracotta/10 rounded-xl flex items-center justify-center mb-6 text-terracotta group-hover:bg-terracotta group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">menu_book</span>
+</div>
+<h4 class="text-xl font-bold text-primary mb-3">Ensiklopedia Digital</h4>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed text-sm">
+                        Akses informasi mendalam mengenai sejarah, filosofi, dan detail artefak budaya yang telah terkurasi oleh para ahli.
+                    </p>
+</div>
+<!-- Card 2 -->
+<div class="group bg-white dark:bg-[#222] p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 hover:border-terracotta/50 transition-colors shadow-sm hover:shadow-lg">
+<div class="w-14 h-14 bg-terracotta/10 rounded-xl flex items-center justify-center mb-6 text-terracotta group-hover:bg-terracotta group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">vrpano</span>
+</div>
+<h4 class="text-xl font-bold text-primary mb-3">Tur Virtual 360°</h4>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed text-sm">
+                        Rasakan pengalaman mengunjungi situs bersejarah dan museum budaya secara virtual dari mana saja.
+                    </p>
+</div>
+<!-- Card 3 -->
+<div class="group bg-white dark:bg-[#222] p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 hover:border-terracotta/50 transition-colors shadow-sm hover:shadow-lg">
+<div class="w-14 h-14 bg-terracotta/10 rounded-xl flex items-center justify-center mb-6 text-terracotta group-hover:bg-terracotta group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">diversity_3</span>
+</div>
+<h4 class="text-xl font-bold text-primary mb-3">Komunitas Pelestari</h4>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed text-sm">
+                        Bergabung dengan komunitas lokal untuk berpartisipasi dalam event dan workshop pelestarian budaya.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Cultural Showcase / Bento Grid -->
+<section class="py-20 bg-neutral-50 dark:bg-neutral-900 border-y border-neutral-200 dark:border-neutral-800">
+<div class="container mx-auto px-6">
+<div class="text-center mb-12">
+<h3 class="text-3xl font-black text-primary mb-4">Galeri Nusantara</h3>
+<p class="text-gray-500 dark:text-gray-400 max-w-xl mx-auto">Cuplikan keindahan ragam budaya yang menanti untuk Anda eksplorasi lebih jauh.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[600px]">
+<!-- Large Item -->
+<div class="md:col-span-2 md:row-span-2 relative group rounded-2xl overflow-hidden cursor-pointer">
+<img alt="Traditional Balinese dancer performing with intricate golden costume" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Traditional Balinese dancer performing with intricate golden costume" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWmqR4K67aRWduv2LRSMjyK4oMHQt6qYwnkjTTMWEHa2d9rX_rADRX8RoPxPGjN3GfP1WYS1bJxyyTGRFFvIoXt6vOBUo1n9xjIWaGxDaZU7LIlqyLGYOW7LiWXQ1nCixP9mPPgV88HFFyE_4oVcZKybTOlyc6E-ELgLnKfVgLKDwoeYa2BI3Q3NtimP9dFg7rLcHtm7V5byhIJzCufAHbShVy9bV7Nh0Rdr_944bT6K_Au_BhnMyjod86gtWgeugtxJahXKYoJR4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="text-gold text-xs font-bold uppercase tracking-wider mb-2 block">Tari Tradisional</span>
+<h4 class="text-white text-2xl font-bold">Legong Keraton, Bali</h4>
+</div>
+</div>
+<!-- Wide Item -->
+<div class="md:col-span-2 relative group rounded-2xl overflow-hidden cursor-pointer">
+<img alt="Detailed texture of Batik fabric pattern" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Detailed texture of Batik fabric pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8Z9Dt5niKsW_5YPA7OvF1T6Hzl3EmrdGRkrSft-zhAUZs7ddoBaGHYq0gyrFps1NmDJrf4AtbjCOjgwaWVcJPNJHZcE9ZyTqWwLrAEip0KP2mCA0P2vRHdVEjPjvN8fdwUo1xrO2iRY3VjhQ8h_wbjlJkfPgOdyvU_6Up8ffPTe9i--lI_tVOd4SYipRcn8vqThuiPQtwrZbGuzCC-l5KAs1fL-WYC9p-YU82eL0QY659DPAa4bUG1ki76jC-F4fVylbdAwrwI64"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="text-gold text-xs font-bold uppercase tracking-wider mb-2 block">Kriya &amp; Wastra</span>
+<h4 class="text-white text-xl font-bold">Batik Tulis, Yogyakarta</h4>
+</div>
+</div>
+<!-- Small Item 1 -->
+<div class="relative group rounded-2xl overflow-hidden cursor-pointer">
+<img alt="Traditional Tongkonan House in Toraja with curved roof" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Traditional Tongkonan House in Toraja with curved roof" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUlGz2m1DBM1PwAOvDFHXppmfrZ49TPPktwp8t4zrF2d0zHcqvUMHne-UuSmCJ1vlFH409mWyTzHCJYQfAmJZ_AP3Ns0eXkxHniox7D5vKkFoIr7VnUi105mC2Qxqu0Ay9_WA-HbuRhp8612yj8HnOY_TeER84aDBgV49zWjacwA3RaSSn4aMDQ12PMIuhs7H2sZ6XjEqryofya_kX5cTaJ0D46K9CsnmJw4enQ1Yk7Vz_UZeSwv1u2VnLdviPh2iuSW7d87G16UM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="text-gold text-xs font-bold uppercase tracking-wider mb-2 block">Arsitektur</span>
+<h4 class="text-white text-lg font-bold">Tongkonan, Toraja</h4>
+</div>
+</div>
+<!-- Small Item 2 -->
+<div class="relative group rounded-2xl overflow-hidden cursor-pointer bg-terracotta flex items-center justify-center p-6">
+<div class="text-center z-10">
+<span class="material-symbols-outlined text-white text-4xl mb-3">arrow_outward</span>
+<h4 class="text-white text-lg font-bold">Lihat Semua<br/>Galeri</h4>
+</div>
+<!-- Decorative circle -->
+<div class="absolute -bottom-10 -right-10 w-32 h-32 bg-white/20 rounded-full blur-2xl"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary pt-20 pb-10 text-white border-t border-white/5 relative overflow-hidden">
+<!-- Abstract Decoration -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-terracotta/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+<div class="container mx-auto px-6 relative z-10">
+<div class="flex flex-col lg:flex-row justify-between gap-12 mb-16">
+<!-- Brand -->
+<div class="lg:w-1/3">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-3xl text-gold">temple_hindu</span>
+<h2 class="text-2xl font-bold">SIBI</h2>
+</div>
+<p class="text-gray-400 mb-8 leading-relaxed">
+                        Sistem Informasi Budaya Indonesia adalah inisiatif digital untuk mendokumentasikan dan mempromosikan kekayaan warisan budaya nusantara kepada generasi penerus dan dunia internasional.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-terracotta transition-colors text-white" href="#">
+<!-- Facebook icon replacement using text -->
+<span class="font-bold text-sm">FB</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-terracotta transition-colors text-white" href="#">
+<span class="font-bold text-sm">IG</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-terracotta transition-colors text-white" href="#">
+<span class="font-bold text-sm">TW</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-terracotta transition-colors text-white" href="#">
+<span class="font-bold text-sm">YT</span>
+</a>
+</div>
+</div>
+<!-- Links -->
+<div class="lg:w-2/3 flex flex-wrap gap-12 lg:gap-24">
+<div>
+<h3 class="text-white font-bold mb-6">Jelajahi</h3>
+<ul class="space-y-4">
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">Peta Budaya</a></li>
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">Provinsi</a></li>
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">Kategori</a></li>
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">Artikel</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold mb-6">Layanan</h3>
+<ul class="space-y-4">
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">Daftarkan Budaya</a></li>
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">API Publik</a></li>
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">Kontribusi</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold mb-6">Bantuan</h3>
+<ul class="space-y-4">
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">FAQ</a></li>
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">Kontak Kami</a></li>
+<li><a class="text-gray-400 hover:text-gold transition-colors" href="#">Kebijakan Privasi</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+<p>© 2023 Sistem Informasi Budaya Indonesia. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
